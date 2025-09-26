@@ -1,0 +1,27 @@
+{
+  "name": "capacitor-test1",
+  "version": "1.0.0",
+  "description": "Simple Capacitor demo app",
+  "main": "www/index.html",
+  "scripts": {
+    "dev": "serve www -l 3000",
+    "serve": "serve www -l 3000",
+    "build": "echo 'No build step needed for this simple demo'",
+    "add:ios": "npm install @capacitor/ios && npx cap add ios",
+    "add:android": "npm install @capacitor/android && npx cap add android",
+    "sync": "npx cap sync",
+    "sync:ios": "npx cap sync ios",
+    "sync:android": "npx cap sync android",
+    "open:ios": "npx cap open ios",
+    "open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/cli": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/ios": "^7.4.3"
+  },
+  "devDependencies": {
+    "serve": "^14.2.5"
+  }
+}
